@@ -115,10 +115,10 @@ params:
         icon: mail-twotone
       - title: Linkedin
         url: "https://www.linkedin.com/in/baptiste-crouvizier-8485a43b0"
-        icon: linkedin
+        icon: linkedin-twotone
       - title: Discord
         url: "https://discord.com/users/925729438790995998"
-        icon: discord
+        icon: discord-twotone
 
   imageZoom:
     enable: true
