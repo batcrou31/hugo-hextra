@@ -102,7 +102,7 @@ params:
 
   navbar:
     displayTitle: true
-    displayLogo: flase
+    displayLogo: false
       
   footer:
     enable: true
