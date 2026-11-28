@@ -105,7 +105,8 @@ params:
     displayLogo: true
     logo:
       path: images/memoji_baptiste.png
-      width: 175
+      # width: 175
+      
   footer:
     enable: true
     displayCopyright: true
