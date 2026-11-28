@@ -4,7 +4,7 @@ type: about
 width: normal
 ---
 <div class="hx:mt-6 hx:mb-6">
-    {{< badge content="Mail" link="mailto:b.crouvizier@hotmail.com" icon="mail-twotone" >}}
+    {{< badge content="Mail" link="mailto:b.crouvizier@hotmail.com" icon="mail-filled" >}}
     {{< badge content="Linkedin" link="https://www.linkedin.com/in/baptiste-crouvizier-8485a43b0" icon="linkedin" >}}
     {{< badge content="Discord" link="https://discord.com/users/925729438790995998" icon="discord" >}}
 </div>
