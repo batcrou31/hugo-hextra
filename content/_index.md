@@ -1,6 +1,7 @@
 ---
 title: Acceuil
 layout: hextra-home
+width: full
 ---
 
 {{< hextra/hero-container image="images/memoji_baptiste.png" imageWidth="300" imageHeight="300" >}}
