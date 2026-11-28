@@ -72,11 +72,15 @@ menu:
       pageRef: /docker/compose
       weight: 5
       params:
+        type: link
         icon: docker
     # Autres
     - name: "À propos"
       pageRef: /about
       weight: 6
+      params:
+        type: link
+        icon: question-mark-circle
     - name: Search
       weight: 7
       params:
