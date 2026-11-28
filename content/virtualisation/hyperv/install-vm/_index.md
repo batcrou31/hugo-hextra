@@ -2,7 +2,6 @@
 title: "Installation d'une machine virtuelle"
 sidebar:
   hide: true
-width: full
 ---
 
 ![](/images/virtualisation/cover-hyperv-install-vm.png)
