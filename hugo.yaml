@@ -71,6 +71,8 @@ menu:
     - name: "Docker"
       pageRef: /docker/compose
       weight: 5
+      params:
+        icon: docker
     # Autres
     - name: "À propos"
       pageRef: /about
