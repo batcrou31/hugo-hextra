@@ -4,7 +4,7 @@ toc: false
 layout: wide
 ---
 
-<div class="hx:mt-6 hx:mb-6">
+<div class="hx:mt-6"></div>
 
 {{< cards >}}
   {{< card
