@@ -103,7 +103,8 @@ params:
   navbar:
     displayTitle: true
     displayLogo: false
-      
+    width: wide
+
   footer:
     enable: true
     displayCopyright: true
