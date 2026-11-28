@@ -102,8 +102,10 @@ params:
 
   navbar:
     displayTitle: true
-    displayLogo: false
-
+    displayLogo: true
+    logo:
+      path: images/memoji_baptiste.png
+      width: 175
   footer:
     enable: true
     displayCopyright: true
