@@ -102,10 +102,7 @@ params:
 
   navbar:
     displayTitle: true
-    displayLogo: true
-    logo:
-      path: images/memoji_baptiste.png
-      width: 32
+    displayLogo: flase
       
   footer:
     enable: true
