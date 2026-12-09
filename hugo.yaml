@@ -120,6 +120,9 @@ params:
       - title: Discord
         url: "https://discord.com/users/925729438790995998"
         icon: discord-twotone
+      - title: Strava
+        url: "https://www.strava.com/athletes/339450930"
+        icon: strava
 
   imageZoom:
     enable: true
