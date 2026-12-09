@@ -22,7 +22,7 @@ layout: hextra-home
 {{< /hextra/hero-subtitle >}}
 </div>
 
-<div class="hx:mb-12">
+<div class="hx:mb-12" hx:rounded-full>
 {{< hero-button-primary text="Mon CV" link="cv_crouvizier_baptiste_12-11-2026.pdf" >}}
 {{< hero-button-secondary text="À propos" link="about" >}}
 </div>
