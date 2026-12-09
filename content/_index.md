@@ -22,10 +22,12 @@ layout: hextra-home
 {{< /hextra/hero-subtitle >}}
 </div>
 
-<div class="hx:mb-6">
-{{< hextra/hero-button text="Mon CV" link="cv_crouvizier_baptiste_12-11-2026.pdf" icon="academic-cap" >}}
-{{< hextra/hero-button text="À propos" link="about" icon="question-mark-circle" >}}
-</div>
+{{< hextra/feature-grid cols="1" >}}
+{{< cards cols="2" >}}
+  {{< card link="cv_crouvizier_baptiste_12-11-2026.pdf" title="Mon CV" icon="academic-cap" >}}
+  {{< card link="about" title="À propos" icon="question-mark-circle" >}}
+{{< /cards >}}
+{{< /hextra/feature-grid >}}  
 
 {{< /hextra/hero-container >}}
 
