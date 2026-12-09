@@ -23,8 +23,8 @@ layout: hextra-home
 </div>
 
 <div class="hx:mb-6">
-{{< hextra/hero-button text="Mon CV" link="cv_crouvizier_baptiste_12-11-2026.pdf" >}}
-{{< hextra/hero-button text="À propos" link="about" >}}
+{{< hextra/hero-button text="Mon CV" link="cv_crouvizier_baptiste_12-11-2026.pdf" icon="academic-cap" >}}
+{{< hextra/hero-button text="À propos" link="about" icon="question-mark-circle" >}}
 </div>
 
 {{< /hextra/hero-container >}}
